@@ -1,0 +1,125 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.9731982946395874,
+      0.7935224771499634,
+      0.7109881639480591
+    ],
+    "bounds_min": [
+      -1.0067940950393677,
+      -0.8268064260482788,
+      -0.6983295679092407
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 4.121732711791992,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      -0.016797900199890137,
+      -0.016641974449157715,
+      0.00632929801940918
+    ],
+    "colors": "absent-renderer-default",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 41,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT5",
+    "normals": "absent-renderer-derived",
+    "requested_camera_distance": 4.121732711791992,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 119089,
+    "vertex_count": 59990,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 1089984,
+    "path": "\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-pelvis-female\\dist\\pelvis-female-hero-v2-emf.10d",
+    "sha256": "fc3f2e7414669189c8c72a37d3256fb28a675f6af97a80a7134b7497228bb392"
+  },
+  "textures": {
+    "asset_key": "inputs/pelvis-female-hero-v2-emf.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-pelvis-female\\dist\\pelvis-female-hero-v2.hmc",
+    "hmc_sha256": "7bd43f97b8b59d52a7bab17f97ba442f5e262879fb0790fe65be65ef5a0fe316",
+    "requested": 0,
+    "resident": 0
+  },
+  "views": [
+    {
+      "bytes": 711838,
+      "camera_distance_applied": 4.121732711791992,
+      "camera_distance_requested": 4.121732711791992,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        -0.016797900199890137,
+        -0.016641974449157715,
+        0.00632929801940918
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 768,
+      "sha256": "1a1674337fb67df8a62d73b090df395f0c520b2775540dcd605328ba819f908e",
+      "width": 768
+    },
+    {
+      "bytes": 694551,
+      "camera_distance_applied": 4.121732711791992,
+      "camera_distance_requested": 4.121732711791992,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.016797900199890137,
+        -0.016641974449157715,
+        0.00632929801940918
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 768,
+      "sha256": "afa1c9ef512616a578bbed32533c3480619d98b2a768ab6e18a00279683143e3",
+      "width": 768
+    },
+    {
+      "bytes": 715639,
+      "camera_distance_applied": 4.121732711791992,
+      "camera_distance_requested": 4.121732711791992,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.016797900199890137,
+        -0.016641974449157715,
+        0.00632929801940918
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 768,
+      "sha256": "5792bf1345a6053a7f83534357d092027f3324965a7c01f5e15af6e5e2604f97",
+      "width": 768
+    }
+  ]
+}
